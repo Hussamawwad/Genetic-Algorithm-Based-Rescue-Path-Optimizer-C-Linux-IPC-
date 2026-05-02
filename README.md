@@ -1,0 +1,1 @@
+# Genetic-Algorithm-Based-Rescue-Path-Optimizer-C-Linux-IPC-
